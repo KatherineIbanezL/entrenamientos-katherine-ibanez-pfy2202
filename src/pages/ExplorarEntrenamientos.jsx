@@ -32,8 +32,8 @@ function ExplorarEntrenamientos() {
   const obtenerRutaImagen = (ruta) => {
     if (!ruta) return 'https://via.placeholder.com/400x250?text=Entrenamiento';
     if (ruta.startsWith('http')) return ruta;
-    const limpia = ruta.startsWith('/') ? ruta.slice(1) : ruta;
-    return `${getBaseUrl()}${limpia}`;
+    const rutaLimpia = ruta.replace(/^\/+/, '');
+    return `${getBaseUrl()}${rutaLimpia}`;
   };
 
   if (cargando) return <p className="text-center py-12 text-indigo-700 font-semibold">Cargando rutinas...</p>;
