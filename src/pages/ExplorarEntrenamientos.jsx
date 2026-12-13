@@ -33,8 +33,11 @@ function ExplorarEntrenamientos() {
     if (!ruta) return 'https://via.placeholder.com/400x250?text=Entrenamiento';
     if (ruta.startsWith('http')) return ruta;
     const rutaLimpia = ruta.replace(/^\/+/, '');
-    return `${getBaseUrl()}${rutaLimpia}`;
-  };
+    const base = typeof window !== 'undefined' && window.location.hostname.includes('github.io')
+        ? '/fitness-katherine-ibanez-pfy2202/'
+        : getBaseUrl();
+    return `${base}${rutaLimpia}`;
+};
 
   if (cargando) return <p className="text-center py-12 text-indigo-700 font-semibold">Cargando rutinas...</p>;
   if (error) return <p className="text-center py-12 text-red-600 font-bold">{error}</p>;
