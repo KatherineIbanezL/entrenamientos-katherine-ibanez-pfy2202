@@ -17,7 +17,7 @@ function Navbar() {
     <nav className="bg-indigo-800 text-white shadow-md">
       <div className="max-w-5xl mx-auto px-4 py-3 flex flex-col sm:flex-row justify-between items-center gap-3">
         <Link to="/entrenamientos" className="text-xl font-extrabold tracking-tight flex items-center gap-2">
-          FitTrack Pro
+          FitHit
         </Link>
 
         <div className="flex items-center gap-2">

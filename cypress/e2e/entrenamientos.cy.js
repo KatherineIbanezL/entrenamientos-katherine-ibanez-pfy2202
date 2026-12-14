@@ -1,4 +1,4 @@
-describe('Flujos E2E - FitTrack Pro (Seguimiento de Entrenamientos)', () => {
+describe('Flujos E2E - FitHit (Seguimiento de Entrenamientos)', () => {
   beforeEach(() => {
     cy.visit('/');
   });

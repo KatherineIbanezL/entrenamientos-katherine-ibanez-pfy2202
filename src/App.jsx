@@ -22,7 +22,7 @@ function App() {
             </Routes>
           </main>
           <footer className="bg-gray-200 text-center py-4 text-sm text-gray-600 mt-auto">
-            © 2026 FitTrack Pro - Seguimiento de Entrenamientos
+            © 2026 FitHit - App de seguimiento de entrenamientos
           </footer>
         </div>
       </Router>

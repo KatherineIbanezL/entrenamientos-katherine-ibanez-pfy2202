@@ -1,4 +1,4 @@
-# FitTrack Pro - Seguimiento de Entrenamientos
+# FitHit - Seguimiento de Entrenamientos
 
 Aplicación web desarrollada con **React 18**, **Vite** y **Tailwind CSS** para el registro y seguimiento de planes de entrenamiento físico. El proyecto implementa simulación de servicios backend mediante **Mock Service Worker (MSW)** para peticiones **REST** y **GraphQL**, análisis estático de código con **ESLint**, pruebas unitarias y de integración con **Jest** y **React Testing Library**, y pruebas End-to-End (E2E) automatizadas con **Cypress**.
 
@@ -15,7 +15,7 @@ Aplicación web desarrollada con **React 18**, **Vite** y **Tailwind CSS** para 
 ## Estructura del Proyecto
 
 ```text
-fitness-katherine-ibanez-pfy2202/
+entrenamientos-katherine-ibanez-pfy2202/
 ├── cypress/
 │   └── e2e/
 │       └── entrenamientos.cy.js       # 4 flujos de pruebas End-to-End con Cypress
@@ -60,8 +60,8 @@ fitness-katherine-ibanez-pfy2202/
 
 1. **Clonar el repositorio e instalar dependencias:**
    ```bash
-   git clone https://github.com/KatherineIbanezL/fitness-katherine-ibanez-pfy2202.git
-   cd fitness-katherine-ibanez-pfy2202
+   git clone https://github.com/KatherineIbanezL/entrenamientos-katherine-ibanez-pfy2202.git
+   cd entrenamientos-katherine-ibanez-pfy2202
    npm install
    ```
 

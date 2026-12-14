@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/fitness-katherine-ibanez-pfy2202/',
+  base: '/entrenamientos-katherine-ibanez-pfy2202',
 });
