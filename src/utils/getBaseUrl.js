@@ -1,1 +1,1 @@
-export const getBaseUrl = () => '/';
+export const getBaseUrl = () => '/entrenamientos-katherine-ibanez-pfy2202/';
